@@ -1,0 +1,7 @@
+This is a safe file.
+No cryptographic algorithms or secrets here.
+Just regular code without any security issues.
+
+
+
+

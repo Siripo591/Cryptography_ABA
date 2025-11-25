@@ -1,0 +1,9 @@
+This is a documentation note.
+It describes high-level architecture.
+No secrets, keys, or credentials are present.
+Safe for scanning demonstrations.
+
+
+
+
+

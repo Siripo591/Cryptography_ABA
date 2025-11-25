@@ -1,0 +1,15 @@
+hash = md5("test")
+hash2 = sha1("hello")
+key = "1234567890123456"
+algorithm = "DES"
+password = "admin123"
+secret = "my_secret_key_here"
+api_key = "sk_live_1234567890abcdef"
+encryption_key = "abcdef1234567890abcdef1234567890"
+des_key = "12345678"
+triple_des = "3DES"
+base64_encoded = "SGVsbG8gV29ybGQ="
+password = "admin123"
+secret_key = "secret123456789012"
+
+
